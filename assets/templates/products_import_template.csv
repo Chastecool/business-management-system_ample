@@ -1,0 +1,10 @@
+name,price,quantity,category,low_stock_threshold
+Primus Beer,5000,50,Beer,5
+Coca-Cola,2000,100,Soda,10
+Nile Pilsner,4500,75,Beer,5
+Fanta Orange,1500,80,Soda,10
+Sprite,1500,60,Soda,10
+Heineken,6000,40,Beer,5
+Tusker,4500,55,Beer,5
+Soda Water,500,100,Soda,15
+Energy Drink,3000,30,Energy Drinks,5
